@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SZYBCIOK | Technologia przyszłości</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #20242c;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #333333;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+            background: #f7f8fa;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #666666;
+            font-size: 19px;
+        }
+
+        .section {
+            padding: 75px 10%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .projects {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .project {
+            background: #f7f8fa;
+            padding: 30px;
+            border-radius: 14px;
+            width: 260px;
+        }
+
+        .project h3 {
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #20242c;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        a {
+            scroll-behavior: smooth;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">SZYBCIOK</div>
+    <nav>
+        <a href="#firma">O firmie</a>
+        <a href="#projekty">Projekty</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Witaj w SZYBCIOK!</h1>
+    <p>Technologia. Przyszłość. Możliwości.</p>
+</section>
+
+<section class="section" id="firma">
+    <h2>O firmie</h2>
+    <p>
+        SZYBCIOK to projekt firmy technologicznej,
+        której celem jest tworzenie nowoczesnych
+        rozwiązań informatycznych.
+    </p>
+</section>
+
+<section class="section" id="projekty">
+    <h2>Nasze projekty</h2>
+
+    <div class="projects">
+        <div class="project">
+            <h3>FOne84</h3>
+            <p>Projekt aplikacji komputerowej.</p>
+        </div>
+
+        <div class="project">
+            <h3>FOneSystem85</h3>
+            <p>Pomysł na własny system komputerowy.</p>
+        </div>
+
+        <div class="project">
+            <h3>AntiVirusFN</h3>
+            <p>Projekt własnego programu antywirusowego.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="kontakt">
+    <h2>Kontakt</h2>
+    <p>Witamy na oficjalnej stronie SZYBCIOK!</p>
+</section>
+
+<footer>
+    © 2026 SZYBCIOK. Wszelkie prawa zastrzeżone.
+</footer>
+
+</body>
+</html>
